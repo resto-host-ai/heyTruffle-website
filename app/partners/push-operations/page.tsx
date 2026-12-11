@@ -3,20 +3,20 @@ import Image from "next/image";
 import { BookDemoButton } from "@/components/ui/BookDemoButton";
 
 const DESCRIPTION =
-  "heytruffle and Push Operations partner to help multilocation restaurant groups run a calmer operation. Push handles your team. heytruffle handles your phones.";
+  "Push runs hiring, scheduling and payroll. heytruffle answers every call, books tables and takes orders. Both fully managed for restaurant groups.";
 
 // Dedicated Push Operations event (was the shared discover-heytruffle event before).
 const CALENDLY_URL =
   "https://calendly.com/d/d3sg-rf8-2rw/discover-heytruffle-push?utm_source=PushOperations&utm_medium=partner&utm_campaign=discover_heytruffle";
 
 export const metadata: Metadata = {
-  title: "heytruffle and Push Operations Partnership — heytruffle",
+  title: "Push Operations + heytruffle: Staff and Phones Covered",
   description: DESCRIPTION,
   alternates: { canonical: "/partners/push-operations/" },
   openGraph: {
-    title: "heytruffle and Push Operations Partnership",
+    title: "Push Operations + heytruffle: Staff and Phones Covered",
     description:
-      "Push handles your team. heytruffle handles your phones. Two fully managed services for multilocation restaurant groups.",
+      "Push runs hiring, scheduling and payroll. heytruffle answers every call, books tables and takes orders. Both fully managed for restaurant groups.",
     url: "https://heytruffle.ai/partners/push-operations/",
   },
 };

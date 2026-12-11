@@ -6,9 +6,9 @@ export const mangosTropicalCafe: CaseStudy = {
   name: "Mango's Tropical Cafe",
   breadcrumbNoLeadingSpace: true,
   seo: {
-    title: "Mango's Tropical Cafe — Case Study — heytruffle",
+    title: "Mango's Tropical Cafe: 2.2K+ Calls Handled by AI",
     description:
-      "How Mango's Tropical Cafe handles tables, experiences and after-hours calls across Orlando and Miami with heytruffle — one line for the whole night.",
+      "How Mango's Tropical Cafe, a Latin and Caribbean venue in Orlando with one location, uses heytruffle's AI host for reservations: 2.2K+ calls handled.",
     canonical: "/case-study/mangos-tropical-cafe/",
   },
   logo: { src: "/images/mangotropicallogo.webp", alt: "Mango's Tropical Cafe" },

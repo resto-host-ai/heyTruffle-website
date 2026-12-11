@@ -5,9 +5,9 @@ export const chelseaCorner: CaseStudy = {
   slug: "chelsea-corner",
   name: "Chelsea Corner",
   seo: {
-    title: "Chelsea Corner — Case Study — heytruffle",
+    title: "Chelsea Corner: 2.2K+ Calls Handled by AI | heytruffle",
     description:
-      "How Chelsea Corner keeps its weekend rush covered with heytruffle — every call answered, the waitlist held and the table booked, so the team stays with the room.",
+      "How Chelsea Corner, an American restaurant in Dallas with one location, uses heytruffle's AI host for reservations: 2.2K+ calls handled.",
     canonical: "/case-study/chelsea-corner/",
   },
   logo: { src: "/images/chelsealogo.webp", alt: "Chelsea Corner" },

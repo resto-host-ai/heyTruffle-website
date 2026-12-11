@@ -5,9 +5,9 @@ export const bairesGrill: CaseStudy = {
   slug: "baires-grill",
   name: "Baires Grill",
   seo: {
-    title: "Baires Grill — Case Study — heytruffle",
+    title: "Baires Grill: 7.5K+ Calls Handled by AI | heytruffle",
     description:
-      "How Baires Grill answered every reservation, private-event and support call across its Miami rooms with heytruffle — a record month, every call answered.",
+      "How Baires Grill, a steakhouse group in Miami with 9 locations, uses heytruffle's AI host for reservations: 7.5K+ calls handled, in English and Spanish.",
     canonical: "/case-study/baires-grill/",
   },
   logo: { src: "/images/logobaires.webp", alt: "Baires Grill" },

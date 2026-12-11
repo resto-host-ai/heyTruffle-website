@@ -5,9 +5,9 @@ export const kyu: CaseStudy = {
   slug: "kyu",
   name: "KYU",
   seo: {
-    title: "KYU — Case Study — heytruffle",
+    title: "KYU: 1.9K+ Calls Handled by AI | heytruffle",
     description:
-      "How KYU resolved 1,964 calls — every single one — across Miami, NYC and Las Vegas with heytruffle, without passing one to the floor.",
+      "How KYU, a Pan-Asian restaurant in Miami with 3 locations, uses heytruffle's AI host for reservations: 1.9K+ calls handled, in English and Spanish.",
     canonical: "/case-study/kyu/",
   },
   logo: { src: "/images/kyulogo.webp", alt: "KYU" },

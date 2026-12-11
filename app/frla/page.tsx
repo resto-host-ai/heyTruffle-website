@@ -11,14 +11,14 @@ const CALENDLY_URL =
   "https://calendly.com/d/d324-kcn-y9j/discover-heytruffle-frla?utm_source=FRLA&utm_medium=association&utm_campaign=discover_heytruffle&utm_content=frla_landing";
 
 const DESCRIPTION =
-  "heytruffle is here to grow your top line and bring in extra revenue with a fully managed AI Concierge. Exclusive offering for Florida Restaurant and Lodging Association members.";
+  "Florida Restaurant & Lodging Association members get 50% off the heytruffle setup fee and a free call review. An AI host that answers every call, 24/7.";
 
 export const metadata: Metadata = {
-  title: "heytruffle for FRLA members | AI Concierge for restaurant groups",
+  title: "FRLA Members: 50% Off AI Phone Answering Setup | heytruffle",
   description: DESCRIPTION,
   alternates: { canonical: "/frla/" },
   openGraph: {
-    title: "heytruffle for FRLA members",
+    title: "FRLA Members: 50% Off AI Phone Answering Setup | heytruffle",
     description: DESCRIPTION,
     url: "https://heytruffle.ai/frla/",
   },

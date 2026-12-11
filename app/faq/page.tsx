@@ -6,10 +6,10 @@ import FaqList from "@/components/faq/FaqList";
 import { FAQS, type Faq } from "@/lib/data/faqs";
 
 const META_DESCRIPTION =
-  "Common questions about restaurant voice AI: features, integrations, ROI, reservations, multi-unit deployment, and how heytruffle automates phone operations 24/7.";
+  "Answers to what operators ask before they sign: how the AI sounds, how it books and takes orders, POS integrations, handoffs to staff and setup time.";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions — heytruffle",
+  title: "Restaurant AI Phone Agent FAQ: Setup, POS & Calls",
   description: META_DESCRIPTION,
   alternates: { canonical: "/faq/" },
 };

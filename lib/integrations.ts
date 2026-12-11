@@ -61,9 +61,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Voice AI for Toast POS — heytruffle",
+      title: "Toast Voice AI: Phone Orders Into Toast | heytruffle",
       description:
-        "heytruffle plugs into the Toast KDS, pulls live menus and guest profiles, and pushes phone orders straight to your POS. 24/7 phone answering, zero manual entry.",
+        "Connect heytruffle to Toast and let AI take phone orders straight into your POS, with menus, modifiers and 86'd items synced. English and Spanish.",
     },
   },
   {
@@ -97,9 +97,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Clover POS AI Voice Automation — heytruffle",
+      title: "Clover AI Phone Answering & Ordering | heytruffle",
       description:
-        "heytruffle plugs into Clover to take 'Order Ahead' phone traffic, sync orders to your register, and free your counter staff during the lunch rush.",
+        "heytruffle answers your restaurant's calls and sends phone orders into Clover with modifiers and allergies. Bilingual EN/ES, tuned weekly.",
     },
   },
   {
@@ -133,9 +133,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Automate Resy Bookings with AI — heytruffle",
+      title: "Resy AI Phone Answering: Book by Phone | heytruffle",
       description:
-        "heytruffle reads your live Resy book over the phone, confirms tables, manages Notify waitlists, and explains cancellation and credit card policies — no staff needed.",
+        "heytruffle books, changes and cancels Resy reservations by phone, 24/7, with your party-size and deposit rules. English and Spanish on every call.",
     },
   },
   {
@@ -169,9 +169,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "OpenTable Voice AI Integration — heytruffle",
+      title: "OpenTable Voice AI: Book Tables by Phone | heytruffle",
       description:
-        "heytruffle reads your live OpenTable availability grid and lets guests book, change, or cancel reservations over the phone in natural speech.",
+        "heytruffle books, changes and cancels OpenTable reservations by phone, 24/7, with your party-size and deposit rules. English and Spanish on every call.",
     },
   },
   {
@@ -208,9 +208,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "AI Hosting for SevenRooms — heytruffle",
+      title: "SevenRooms AI Phone Answering: Book by Phone | heytruffle",
       description:
-        "heytruffle uses your SevenRooms guest CRM on every call — greets regulars by name, pulls live guest tags, and marks reservations for the floor team automatically.",
+        "heytruffle books, changes and cancels SevenRooms reservations by phone, 24/7, with your party-size and deposit rules. English and Spanish on every call.",
     },
   },
   {
@@ -244,9 +244,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Automate Grubhub Phone Traffic with Voice AI — heytruffle",
+      title: "Grubhub + AI Phone Ordering for Restaurants | heytruffle",
       description:
-        "heytruffle hosts your Grubhub phone traffic 24/7, answers delivery-zone and deals questions, and funnels callers into a confirmed order.",
+        "Use heytruffle with Grubhub: the AI takes pickup and delivery orders by phone, so calls stop tying up your staff. English and Spanish, tuned weekly.",
     },
   },
   {
@@ -280,9 +280,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Voice AI for DoorDash Orders — heytruffle",
+      title: "DoorDash + AI Phone Ordering for Restaurants | heytruffle",
       description:
-        "heytruffle handles DoorDash phone traffic, gives real-time order status, and SMSes 'Order Now' links so your team can focus on the food.",
+        "Use heytruffle with DoorDash: the AI takes pickup and delivery orders by phone, so calls stop tying up your staff. English and Spanish, tuned weekly.",
     },
   },
   {
@@ -316,9 +316,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Voice AI for Uber Eats Merchants — heytruffle",
+      title: "Uber Eats + AI Phone Ordering for Restaurants | heytruffle",
       description:
-        "heytruffle hosts your Uber Eats phone traffic, knows your hours and promos, and routes high-commission inquiries to your direct ordering site.",
+        "Use heytruffle with Uber Eats: the AI takes pickup and delivery orders by phone, so calls stop tying up your staff. English and Spanish, tuned weekly.",
     },
   },
   {
@@ -355,9 +355,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "AI Voice for Postmates Partners — heytruffle",
+      title: "Postmates + AI Phone Ordering for Restaurants | heytruffle",
       description:
-        "heytruffle fields Postmates status calls via the Postmates API, identifies the caller by phone number, and keeps your prep team focused on the food.",
+        "Use heytruffle with Postmates: the AI takes pickup and delivery orders by phone, so calls stop tying up your staff. English and Spanish, tuned weekly.",
     },
   },
   {
@@ -391,9 +391,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Flipdish Direct Ordering with Voice AI — heytruffle",
+      title: "Flipdish + AI Phone Ordering for Restaurants | heytruffle",
       description:
-        "heytruffle promotes your Flipdish loyalty programs on every call and SMSes deep-links to your branded web store and mobile app — direct sales, no marketplace cut.",
+        "Use heytruffle with Flipdish: the AI takes pickup and delivery orders by phone, so calls stop tying up your staff. English and Spanish, tuned weekly.",
     },
   },
   {
@@ -428,9 +428,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Commission-Free Orders via ChowNow & AI — heytruffle",
+      title: "ChowNow + AI Phone Ordering for Restaurants | heytruffle",
       description:
-        "heytruffle moves phone customers to your commission-free ChowNow store automatically — explains the benefits of ordering direct and sends an SMS link mid-call.",
+        "Use heytruffle with ChowNow: the AI takes pickup and delivery orders by phone, so calls stop tying up your staff. English and Spanish, tuned weekly.",
     },
   },
   {
@@ -469,9 +469,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Voice AI for Square POS — heytruffle",
+      title: "Square Voice AI: AI Phone Ordering for Square | heytruffle",
       description:
-        "heytruffle plugs into Square, pulls your live menu, and pushes phone orders straight to your register. 24/7 phone answering, zero manual entry.",
+        "heytruffle answers calls and sends phone orders into Square POS with modifiers and allergies, plus a text payment link. English and Spanish on every call.",
     },
   },
   {
@@ -509,9 +509,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Voice AI for SpotOn Restaurants — heytruffle",
+      title: "SpotOn AI Phone Answering & Ordering | heytruffle",
       description:
-        "heytruffle plugs into SpotOn to take phone-order traffic, sync orders to your terminal, and free your counter staff during the rush.",
+        "heytruffle answers your restaurant's calls and sends phone orders into SpotOn with modifiers and allergies. Bilingual EN/ES, tuned weekly.",
     },
   },
   {
@@ -548,9 +548,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Voice AI for Aloha POS — heytruffle",
+      title: "Aloha POS Voice AI: AI Phone Answering for NCR Aloha",
       description:
-        "heytruffle plugs into Aloha POS, pulls live menus, and pushes phone orders straight to your ticket line. 24/7 phone answering, zero manual entry.",
+        "heytruffle answers your restaurant's calls and sends phone orders into NCR Aloha with modifiers and allergies. Bilingual, tuned weekly by our team.",
     },
   },
   {
@@ -587,9 +587,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Olo Direct Ordering with Voice AI — heytruffle",
+      title: "Olo + AI Phone Ordering for Restaurants | heytruffle",
       description:
-        "heytruffle hosts your Olo phone traffic 24/7, answers menu and hours questions, and sends an ordering link so callers can finish on their own.",
+        "Use heytruffle with Olo: the AI takes pickup and delivery orders by phone, so calls stop tying up your staff. English and Spanish, tuned weekly.",
     },
   },
   {
@@ -627,9 +627,9 @@ export const INTEGRATIONS: readonly Integration[] = [
       },
     ],
     meta: {
-      title: "Voice AI for Stream — heytruffle",
+      title: "Stream AI Phone Answering & Ordering | heytruffle",
       description:
-        "heytruffle plugs into Stream, mirrors your live menu, and pushes every phone order into Stream — synced to your POS and channels in real time. 24/7 answering, zero manual entry.",
+        "heytruffle answers your restaurant's calls and sends phone orders into Stream with modifiers and allergies. Bilingual EN/ES, tuned weekly.",
     },
   },
 ] as const;

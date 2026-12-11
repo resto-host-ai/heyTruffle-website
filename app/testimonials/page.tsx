@@ -4,10 +4,10 @@ import Partner from "@/components/marketing/Partner";
 import Testimonials from "@/components/marketing/Testimonials";
 
 const DESCRIPTION =
-  "See what restaurant operators say about heytruffle — the fully managed voice AI service that answers 100% of calls, recovers missed revenue, and runs 24/7 across your chain.";
+  "Watch the owners of Mojitos and Rreal Tacos explain how heytruffle's AI host answers every call and frees their staff to focus on guests in the room.";
 
 export const metadata: Metadata = {
-  title: "Client Testimonials — heytruffle",
+  title: "heytruffle Reviews: Restaurant Owners on Our AI Host",
   description: DESCRIPTION,
   alternates: { canonical: "/testimonials/" },
 };

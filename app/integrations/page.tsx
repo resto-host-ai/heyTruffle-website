@@ -3,9 +3,9 @@ import Link from "next/link";
 import { INTEGRATIONS } from "@/lib/integrations";
 
 export const metadata: Metadata = {
-  title: "Integrations — heytruffle",
+  title: "Restaurant Voice AI Integrations: POS, Bookings & Delivery",
   description:
-    "heytruffle plugs into the POS, reservation and ordering tools restaurants already run. Browse every integration and see how each one works.",
+    "heytruffle connects with 16 POS, reservation and delivery systems, including Toast, Square, Clover, Resy, OpenTable and SevenRooms. See what syncs.",
   alternates: { canonical: "/integrations/" },
 };
 

@@ -6,14 +6,14 @@ const CALENDLY_URL =
   "https://calendly.com/d/dtt4-78h-m83/discover-heytruffle-mrla?utm_source=MRLA&utm_medium=partner&utm_campaign=discover_heytruffle";
 
 const DESCRIPTION =
-  "heytruffle is here to grow your top line and bring in extra revenue with a fully managed AI Concierge. Exclusive offering for Michigan Restaurant and Lodging Association members.";
+  "Michigan Restaurant & Lodging Association members get 50% off the heytruffle setup fee and a free call review. An AI host that answers every call, 24/7.";
 
 export const metadata: Metadata = {
-  title: "heytruffle for MRLA members | AI Concierge for restaurant groups",
+  title: "MRLA Members: 50% Off AI Phone Answering Setup | heytruffle",
   description: DESCRIPTION,
   alternates: { canonical: "/mrla/" },
   openGraph: {
-    title: "heytruffle for MRLA members",
+    title: "MRLA Members: 50% Off AI Phone Answering Setup | heytruffle",
     description: DESCRIPTION,
     url: "https://heytruffle.ai/mrla/",
   },

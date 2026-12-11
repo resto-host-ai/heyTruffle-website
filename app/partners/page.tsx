@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const DESCRIPTION =
-  "heytruffle partners with the platforms and associations restaurant groups already trust: Push Operations for workforce management, and the Michigan Restaurant & Lodging Association.";
+  "Become a heytruffle partner. Bring AI phone answering, reservations and phone ordering to the restaurants you work with, with our team running it.";
 
 export const metadata: Metadata = {
-  title: "Partners & Associations — heytruffle",
+  title: "Partner With heytruffle: Restaurant Voice AI Partners",
   description: DESCRIPTION,
   alternates: { canonical: "/partners/" },
   openGraph: {
-    title: "Partners & Associations — heytruffle",
+    title: "Partner With heytruffle: Restaurant Voice AI Partners",
     description: DESCRIPTION,
     url: "https://heytruffle.ai/partners/",
   },

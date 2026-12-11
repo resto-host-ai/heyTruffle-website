@@ -33,9 +33,9 @@ export const rrealTacos: CaseStudy = {
   slug: "rreal-tacos",
   name: "Rreal Tacos",
   seo: {
-    title: "Rreal Tacos — Case Study — heytruffle",
+    title: "Rreal Tacos: 19K+ Calls a Month Handled by AI | heytruffle",
     description:
-      "How Rreal Tacos' AI host answers every call across 12 Atlanta locations — 19K+ calls handled, ~520 host hours back on the floor.",
+      "How Rreal Tacos uses heytruffle across 12 Atlanta locations: 19,362 calls handled in June 2026, 88% fully resolved and about 520 host hours saved.",
     canonical: "/case-study/rreal-tacos/",
   },
   logo: { src: "/images/rreal_logo.webp", alt: "Rreal Tacos" },

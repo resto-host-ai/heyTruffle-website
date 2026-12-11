@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 /**
  * RealRoi — closes the AI host story: how little it takes for the AI
  * Concierge to pay for itself in a month (Figma "Landing 2").
@@ -61,7 +63,7 @@ export default function RealRoi() {
             Real ROI<span className="hidden md:inline">.</span>
           </p>
           <h2 className="mt-2 font-serif text-[24px] font-normal! leading-[1.1] md:max-w-[calc(190*var(--fx))] md:text-[calc(26*var(--fx))]">
-            What covers a full month?
+            What Pays for a Full Month?
           </h2>
         </div>
 
@@ -97,6 +99,17 @@ export default function RealRoi() {
           ))}
         </div>
       </div>
+
+      <p className="mx-auto mt-5 text-center text-[15px] leading-[1.5] text-cream/90 md:mt-[calc(28*var(--fx))] md:max-w-[calc(1330*var(--fx))] md:text-[calc(19*var(--fx))]">
+        <strong className="font-semibold text-cream">
+          Any one of them covers your AI host for a month.
+        </strong>{" "}
+        Plans start at $299 per month.{" "}
+        <Link href="/pricing/" className="text-brand-orange underline underline-offset-4">
+          See pricing
+        </Link>
+        .
+      </p>
     </section>
   );
 }

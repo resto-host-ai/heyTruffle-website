@@ -81,8 +81,8 @@ export default function Contact() {
             Let&rsquo;s unlock <br /> your missed revenue.
           </h2>
           <p className="mt-5 max-w-md text-[16px] leading-[1.6] text-cream/90 md:mt-[calc(32*var(--fx))] md:max-w-[calc(500*var(--fx))] md:text-[calc(22*var(--fx))]">
-            Enter your details to schedule a free consultation and see how much
-            in sales you&rsquo;re leaving on the table.
+            Tell us about your restaurant and we&rsquo;ll show you what heytruffle
+            would capture on your line.
           </p>
         </div>
 

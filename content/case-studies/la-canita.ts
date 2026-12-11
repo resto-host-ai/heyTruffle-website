@@ -5,9 +5,9 @@ export const laCanita: CaseStudy = {
   slug: "la-canita",
   name: "La Cañita",
   seo: {
-    title: "La Cañita — Case Study — heytruffle",
+    title: "La Cañita: 884 Calls Handled by AI | heytruffle",
     description:
-      "How La Cañita answers every call in two languages across its Miami rooms with heytruffle — booked in English, reservado en español.",
+      "How La Cañita, a Cuban restaurant in Miami with 2 locations, uses heytruffle's AI host for reservations: 884 calls handled, in English and Spanish.",
     canonical: "/case-study/la-canita/",
   },
   logo: { src: "/images/lacanitalogo.webp", alt: "La Cañita" },

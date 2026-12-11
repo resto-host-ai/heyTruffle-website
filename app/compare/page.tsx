@@ -4,9 +4,9 @@ import Link from "next/link";
 import { COMPETITORS } from "@/lib/data/compare";
 
 export const metadata: Metadata = {
-  title: "Compare heytruffle — AI phone answering alternatives",
+  title: "Compare Restaurant AI Voice Agents: Slang, Loman & More",
   description:
-    "See how heytruffle's fully managed AI Concierge compares to Slang AI, Loman AI and TableVoice for restaurant phone answering.",
+    "Compare restaurant AI phone agents side by side: integrations, languages, pricing, setup and who runs the system after launch. See how heytruffle compares.",
   alternates: { canonical: "/compare/" },
 };
 

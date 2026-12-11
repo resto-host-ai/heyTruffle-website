@@ -90,9 +90,9 @@ export const metadata: Metadata = {
   // Plain-string default title: it covers the home page and any route that
   // sets no title of its own. Existing pages already append "— heytruffle" to
   // their own titles, so no template is used (it would double the suffix).
-  title: "heytruffle, AI phone answering for restaurant groups",
+  title: "AI Voice Agent for Restaurants: 24/7 Phone Answering",
   description:
-    "An AI phone answering system for restaurant groups. We build it for your brand, run it, and tune it every week. Reservations, orders, catering and events.",
+    "heytruffle's AI voice agent for restaurants answers every call 24/7, books tables, sends orders to your POS and routes catering, in English and Spanish.",
   alternates: { canonical: "/" },
   verification: {
     google: "A7AGiI5P2uFC-8t5bwNa0gRWdbT5sI5WZpVVQCgZRW0",
@@ -101,16 +101,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "heytruffle",
-    title: "heytruffle, AI phone answering for restaurant groups",
+    title: "AI Voice Agent for Restaurants: 24/7 Phone Answering",
     description:
-      "An AI phone answering system for restaurant groups. We build it for your brand, run it, and tune it every week. Reservations, orders, catering and events.",
+      "heytruffle's AI voice agent for restaurants answers every call 24/7, books tables, sends orders to your POS and routes catering, in English and Spanish.",
     url: "https://heytruffle.ai/",
   },
   twitter: {
     card: "summary_large_image",
-    title: "heytruffle, AI phone answering for restaurant groups",
+    title: "AI Voice Agent for Restaurants: 24/7 Phone Answering",
     description:
-      "An AI phone answering system for restaurant groups. We build it for your brand, run it, and tune it every week. Reservations, orders, catering and events.",
+      "heytruffle's AI voice agent for restaurants answers every call 24/7, books tables, sends orders to your POS and routes catering, in English and Spanish.",
   },
 };
 

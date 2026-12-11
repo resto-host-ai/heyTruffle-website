@@ -11,6 +11,7 @@ import {
   formatDate,
   renderMarkdown,
 } from "@/lib/blog";
+import { BLOG_SCHEMA } from "@/lib/data/blog-schema";
 
 export function generateStaticParams() {
   return getPostSlugs().map((slug) => ({ slug }));
@@ -57,8 +58,16 @@ export default async function BlogPostPage({
     .filter((p) => p.slug !== slug)
     .slice(0, 3);
 
+  const schema = BLOG_SCHEMA[slug];
+
   return (
     <main className="bg-cream">
+      {schema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      )}
       {/* ---- Hero — dark warm field matching the case-study heroes ---- */}
       <section className="relative overflow-hidden bg-[#251f21] pb-12 pt-28 text-cream md:pb-16 md:pt-32">
         <div aria-hidden className="pointer-events-none absolute inset-0">

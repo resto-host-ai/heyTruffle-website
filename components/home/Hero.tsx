@@ -37,16 +37,22 @@ export default async function Hero() {
           only the search bar and player (which have their own layers)
           visible. Its own stacking layer keeps the copy on top. */}
       <div className="relative z-10 flex w-full flex-col items-center justify-end gap-5 px-6 pt-[164px] text-center text-cream desk-tall:gap-6 desk-tall:pt-28 desk-short:gap-4 desk-short:pt-28 md:min-h-[calc(100svh-330px)] md:pt-24">
+        {/* Eyebrow — the brand line, kept as small copy above the H1 (not a
+            heading) so the H1 can carry the primary keyword. */}
+        <p className="m-0 font-body text-[13px] font-medium uppercase tracking-[0.14em] text-cream/80 sm:text-[calc(15*var(--fx))]">
+          Grow sales from the calls you already get.
+        </p>
+
         {/* Headline — the page's single H1. */}
-        <h1 className="m-0 max-w-[1000px] font-serif text-[32px] font-bold! leading-[105%] tracking-tight text-cream sm:max-w-[calc(1000*var(--fx))] sm:text-[calc(72*var(--fx))]">
-          Grow sales from <br/> the calls you already get.
+        <h1 className="m-0 max-w-[1000px] text-balance font-serif text-[32px] font-bold! leading-[105%] tracking-tight text-cream sm:max-w-[calc(1100*var(--fx))] sm:text-[calc(68*var(--fx))]">
+          The AI Voice Agent for Restaurants That Answers Every Call
         </h1>
 
         {/* Subtitle */}
         <p className="font-body w-full max-w-[800px] text-[16px] font-normal leading-[150%] text-cream/90 sm:max-w-[calc(800*var(--fx))] sm:text-[calc(20*var(--fx))]">
-          A fully managed AI Concierge that books reservations, takes orders
-          and handles catering. Trained for your brand, run by our team. 
-          Free to try. No sign-up. Under 30 seconds.
+          heytruffle is the AI voice agent for restaurants that books tables,
+          takes orders into your POS and handles catering, 24/7 in English and
+          Spanish. Built for your brand, run by our team.
         </p>
 
         {/* Search + primary CTA, with "Talk to our team" beside it.
@@ -60,6 +66,10 @@ export default async function Hero() {
               below the bar — no modal takeover. */}
           <HeroSearch ctaLabel={label} />
         </div>
+
+        <p className="m-0 font-body text-[14px] font-normal text-cream/75 sm:text-[calc(16*var(--fx))]">
+          Free to try. No sign-up. Under 30 seconds.
+        </p>
 
       </div>
 

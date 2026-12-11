@@ -3,10 +3,10 @@ import CareersWizard from "@/components/careers/CareersWizard";
 import { ROLES } from "@/lib/data/careers";
 
 const META_DESCRIPTION =
-  "Open roles at heytruffle: sales, engineering, design, and marketing positions on an AI-native team building voice AI for restaurants.";
+  "Join heytruffle and build the AI hosts that answer restaurant calls across the U.S. See our open roles and how our team works with restaurant groups.";
 
 export const metadata: Metadata = {
-  title: "Careers — heytruffle",
+  title: "Careers at heytruffle: Build Voice AI for Restaurants",
   description: META_DESCRIPTION,
   alternates: { canonical: "/careers/" },
 };

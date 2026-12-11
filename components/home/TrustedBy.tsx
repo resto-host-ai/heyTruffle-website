@@ -51,10 +51,13 @@ export default function TrustedBy() {
   return (
     <section id="trusted" className="pb-6 pt-16 md:pt-[calc(80*var(--fx))]">
       <div className="mx-auto w-full px-6 lg:px-[73px]">
-        <h2 className="reveal reveal-up font-body text-center text-[16px] font-normal! leading-[145%] md:text-[calc(18*var(--fx))] text-cream/90">
+        <h2 className="reveal reveal-up text-center font-serif text-[28px] font-normal! leading-[1.15] text-cream md:text-[calc(44*var(--fx))]">
+          Restaurant Groups That Never Miss a Call
+        </h2>
+        <p className="reveal reveal-up mt-3 font-body text-center text-[16px] font-normal leading-[145%] md:mt-[calc(16*var(--fx))] md:text-[calc(18*var(--fx))] text-cream/90">
           Restaurants powered by heytruffle answer every call.{" "}
           <span className="text-[#d592f3]">Your restaurant can too.</span>
-        </h2>
+        </p>
       </div>
 
       {/* Infinite carousel. The edge fade is a mask only from md — masking a

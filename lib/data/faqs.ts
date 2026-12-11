@@ -11,6 +11,15 @@ export type Faq = {
   };
 };
 
+/** Shown first in the /pricing FAQ only (targets "restaurant ai voice agent
+ *  pricing"); not part of the /faq page list. */
+export const PRICING_COST_FAQ: Faq = {
+  id: "ai-voice-agent-cost",
+  question: "How much does an AI voice agent for restaurants cost?",
+  answer:
+    "Most AI voice agents for restaurants cost between $85 and $600 per month in 2026. Answering-only plans sit at the low end, while plans that book reservations, send orders to your POS and route catering cost more. heytruffle plans are $299, $399 and $499 per month, each starting with a 90-day pilot, and multi-location groups get volume pricing on our Enterprise plan. All three plans include weekly tuning by our team and English and Spanish on every call. When you compare vendors, look past the monthly price: setup fees, overages, paid integrations and who keeps your menu updated all change the real cost.",
+};
+
 export const FAQS: readonly Faq[] = [
   {
     id: "features-to-look-for",

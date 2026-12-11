@@ -46,8 +46,8 @@ export default function TeamSection() {
             dashboard to manage
           </h2>
           <p className="mx-auto mt-6 max-w-xl font-body text-[16px] font-normal leading-[145%] text-[#251f21] md:mt-[calc(28*var(--fx))] md:max-w-[calc(640*var(--fx))] md:text-[calc(24*var(--fx))]">
-            Our team reviews real calls, catch what needs fixing, and
-            improve your concierge every week.
+            Our team reviews real calls, catches what needs fixing and improves
+            your AI host every week.
           </p> 
         </div>
 

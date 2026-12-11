@@ -1181,6 +1181,30 @@ button:not(:disabled),
   border-radius: 0.35rem;
   font-size: 0.9em;
 }
+/* GFM tables. display:block + overflow lets a wide table scroll sideways on
+   phones instead of stretching the article column. */
+.post-body table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.75rem 0;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.post-body th,
+.post-body td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(37, 31, 33, 0.12);
+  text-align: left;
+  vertical-align: top;
+  min-width: 9rem;
+}
+.post-body th {
+  font-weight: 600;
+  color: #251f21;
+  border-bottom: 2px solid var(--color-brand-orange);
+}
 
 /* Per-client Privacy Policy / Terms (components/layout/BrandLegalPage.tsx):
    markdown from lib/legal/brand-templates.ts, styled like LegalPage's blocks. */

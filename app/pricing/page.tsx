@@ -5,13 +5,14 @@ import PricingPilotBanner from "@/components/marketing/PricingPilotBanner";
 import PricingRoiCalculator from "@/components/marketing/PricingRoiCalculator";
 import CaseStudiesMarquee from "@/components/case-study/CaseStudiesMarquee";
 import FaqList from "@/components/faq/FaqList";
+import { FAQS, PRICING_COST_FAQ } from "@/lib/data/faqs";
 import PricingUndecidedCta from "@/components/marketing/PricingUndecidedCta";
 
 const META_DESCRIPTION =
-  "heytruffle pricing for restaurants: Standard, Executive and Enterprise plans. Fully managed AI phone answering with human oversight, starting at $299/mo.";
+  "heytruffle plans run $299, $399 and $499 a month, each with a 90-day pilot. Weekly tuning and English and Spanish included. Volume pricing for groups.";
 
 export const metadata: Metadata = {
-  title: "Pricing — heytruffle",
+  title: "Restaurant AI Voice Agent Pricing: From $299 | heytruffle",
   description: META_DESCRIPTION,
   alternates: { canonical: "/pricing/" },
 };
@@ -61,7 +62,7 @@ export default function PricingPage() {
             </h2>
           </div>
           <div className="mt-12">
-            <FaqList />
+            <FaqList faqs={[PRICING_COST_FAQ, ...FAQS]} />
           </div>
         </div>
       </section>

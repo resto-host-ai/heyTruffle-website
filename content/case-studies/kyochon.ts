@@ -5,9 +5,9 @@ export const kyochon: CaseStudy = {
   slug: "kyochon",
   name: "Kyochon",
   seo: {
-    title: "Kyochon — Case Study — heytruffle",
+    title: "Kyochon: 1.1K+ Calls Handled by AI | heytruffle",
     description:
-      "How Kyochon keeps its takeout and delivery line moving with heytruffle — the kitchen keeps cooking, the order still gets taken.",
+      "How Kyochon, a Korean chicken brand in Los Angeles with 2 locations, uses heytruffle's AI host for phone orders: 1.1K+ calls handled.",
     canonical: "/case-study/kyochon/",
   },
   logo: { src: "/images/kyochonlogo.webp", alt: "Kyochon" },

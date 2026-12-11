@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import BlogIndex from "./BlogIndex";
 
 const DESCRIPTION =
-  "Insights on AI voice hosts, restaurant revenue recovery, and modern hospitality operations from the heytruffle team.";
+  "Guides for restaurant operators on voice AI, missed calls, phone orders, reservations and POS integrations, with data from real restaurant phone lines.";
 
 export const metadata: Metadata = {
-  title: "Blog — heytruffle",
+  title: "Restaurant Voice AI & Phone Answering Blog | heytruffle",
   description: DESCRIPTION,
   alternates: { canonical: "/blog/" },
 };

@@ -5,9 +5,9 @@ export const aplos: CaseStudy = {
   slug: "aplos",
   name: "Aplós",
   seo: {
-    title: "Aplós — Case Study — heytruffle",
+    title: "Aplós: 3.2K+ Calls Handled by AI | heytruffle",
     description:
-      "How Aplós answered pickup, waitlist and catering calls across four Mississippi dining rooms as one with heytruffle.",
+      "How Aplós, a Mediterranean restaurant group in Mississippi with 4 locations, uses heytruffle's AI host for phone orders: 3.2K+ calls handled.",
     canonical: "/case-study/aplos/",
   },
   logo: { src: "/images/aploslogo.webp", alt: "Aplós" },

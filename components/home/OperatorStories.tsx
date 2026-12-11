@@ -171,15 +171,11 @@ export default function OperatorStories() {
 
       <div className="relative mx-auto md:max-w-[calc(1353*var(--fx))]">
         <h2 className="text-center font-serif text-[36px] font-normal! leading-[1.1] md:text-[calc(70*var(--fx))]">
-          Trusted by operatores
+          Results From Restaurant Groups
         </h2>
 
-        <p className="block md:hidden mx-auto mt-4 max-w-[680px] text-center text-[16px] leading-[1.45] text-cream/90 md:mt-[calc(24*var(--fx))] md:max-w-[calc(700*var(--fx))] md:text-[calc(24*var(--fx))]">
-          From independent restaurants
-          to multi-location groups.
-        </p>
-        <p className="hidden md:block mx-auto mt-4 max-w-[680px] text-center text-[16px] leading-[1.45] text-cream/90 md:mt-[calc(24*var(--fx))] md:max-w-[calc(700*var(--fx))] md:text-[calc(24*var(--fx))]">
-          From independent restaurants to multi-location groups, these are the outcomes our locations are seeing.
+        <p className="mx-auto mt-4 max-w-[680px] text-center text-[16px] leading-[1.45] text-cream/90 md:mt-[calc(24*var(--fx))] md:max-w-[calc(700*var(--fx))] md:text-[calc(24*var(--fx))]">
+          Here&apos;s what restaurants see once heytruffle answers their phones.
         </p>
 
         {several ? (

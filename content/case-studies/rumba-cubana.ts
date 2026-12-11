@@ -5,9 +5,9 @@ export const rumbaCubana: CaseStudy = {
   slug: "rumba-cubana",
   name: "Rumba Cubana",
   seo: {
-    title: "Rumba Cubana — Case Study — heytruffle",
+    title: "Rumba Cubana: 4K+ Calls Handled by AI | heytruffle",
     description:
-      "How Rumba Cubana keeps six New Jersey kitchens covered with heytruffle — every call answered, the table booked and the link sent, with the same warm welcome at each.",
+      "How Rumba Cubana, a Cuban restaurant group in New Jersey with 6 locations, uses heytruffle's AI host for reservations: 4K+ calls handled.",
     canonical: "/case-study/rumba-cubana/",
   },
   logo: { src: "/images/rumbalogo.webp", alt: "Rumba Cubana" },

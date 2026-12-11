@@ -36,9 +36,9 @@ export const COMPETITORS: readonly CompetitorProfile[] = [
   {
     slug: "slang-ai",
     name: "Slang AI",
-    metaTitle: "heytruffle vs Slang AI — managed AI Concierge vs software you run",
+    metaTitle: "heytruffle vs Slang.ai: Pricing, Integrations & Setup",
     metaDescription:
-      "heytruffle vs Slang AI, compared honestly. heytruffle is a fully managed AI Concierge tuned by a human team every week. Slang AI is a self serve reservations platform you configure and run.",
+      "Comparing heytruffle and Slang.ai for restaurants: pricing, POS and reservation integrations, phone orders, languages and who manages the AI for you.",
     heroTagline:
       "Both answer your restaurant’s calls with AI. Slang is a self serve reservations platform you set up and run. heytruffle is a fully managed service: a human team trains, monitors and tunes your AI Concierge every week.",
     otherModelLabel: "Software",
@@ -82,9 +82,9 @@ export const COMPETITORS: readonly CompetitorProfile[] = [
   {
     slug: "loman-ai",
     name: "Loman AI",
-    metaTitle: "heytruffle vs Loman AI — managed AI Concierge vs a phone agent you run",
+    metaTitle: "Loman AI Alternative: heytruffle vs Loman Compared",
     metaDescription:
-      "heytruffle vs Loman AI, compared honestly. heytruffle is a fully managed, hospitality led AI Concierge tuned by a human team every week. Loman AI is a self serve, autonomous phone agent you configure and run.",
+      "Looking for a Loman AI alternative? Compare heytruffle and Loman on pricing, integrations, reservations, catering, languages and done-for-you support.",
     heroTagline:
       "Both answer your restaurant’s calls with AI. Loman is a self serve, autonomous phone agent you set up and run. heytruffle is a fully managed, hospitality led service: a human team trains, monitors and tunes your AI Concierge every week.",
     otherModelLabel: "Software",
@@ -127,9 +127,9 @@ export const COMPETITORS: readonly CompetitorProfile[] = [
   {
     slug: "tablevoice",
     name: "TableVoice",
-    metaTitle: "heytruffle vs TableVoice — a fully managed AI Concierge for US restaurant groups",
+    metaTitle: "Tablevoice Alternative: heytruffle vs TableVoice",
     metaDescription:
-      "heytruffle vs TableVoice, compared honestly. Both are warm and hospitality led. heytruffle is a fully managed service tuned by a human team every week, built for US multilocation restaurant groups.",
+      "Compare heytruffle and TableVoice for restaurant phone answering: reservations, POS orders, catering, English and Spanish calls, pricing and support.",
     heroTagline:
       "Both are warm, hospitality led AI hosts. TableVoice onboards you and hands you a tool to manage. heytruffle keeps operating your phones as a service, with a human team tuning your AI Concierge every week.",
     otherModelLabel: "Software",

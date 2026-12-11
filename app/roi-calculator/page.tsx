@@ -3,9 +3,9 @@ import Image from "next/image";
 import { RoiCalculatorForm } from "@/components/roi-calculator";
 
 export const metadata: Metadata = {
-  title: "ROI Calculator — heytruffle",
+  title: "Restaurant Voice AI ROI Calculator | heytruffle",
   description:
-    "Calculate your monthly upside in seconds. Find out what revenue you're leaving on the table every time a call goes unanswered.",
+    "Estimate the revenue your restaurant loses to missed calls and the ROI of an AI phone agent. Enter calls per day, average ticket and number of locations.",
   alternates: { canonical: "/roi-calculator/" },
 };
 

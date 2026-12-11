@@ -367,13 +367,13 @@ function StoryCopy({ s }: { s: Story }) {
         <span className="mr-3 text-brand-orange">{s.n}</span>
         <span className="text-cream/70">{s.eyebrow}</span>
       </p>
-      <h2
+      <h3
         className="mt-4 font-serif text-[34px] font-normal! leading-[1.08] md:text-[calc(48*var(--fx))]"
         style={anim("story-fade-up", 520, 80)}
       >
         {s.title[0]} <br className="hidden md:inline" />
         {s.title[1]}
-      </h2>
+      </h3>
       <p
         className="mt-5 max-w-[600px] text-[17px] leading-[1.35] text-cream/90 md:text-[calc(22*var(--fx))]"
         style={anim("story-fade-up", 520, 170)}
@@ -446,6 +446,17 @@ export default function AiHostStory() {
         <div className="absolute -right-[25%] top-[40%] h-[65%] w-[75%] bg-[radial-gradient(closest-side,rgba(55,90,190,0.32),transparent)]" />
       </div>
       <div className="mx-auto md:max-w-[calc(1330*var(--fx))]">
+        {/* Section heading. Each story below carries an H3 under it. */}
+        <div className="mx-auto mb-14 max-w-[900px] text-center md:mb-[calc(40*var(--fx))] md:max-w-[calc(900*var(--fx))]">
+          <h2 className="font-serif text-[34px] font-normal! leading-[1.1] md:text-[calc(56*var(--fx))]">
+            What Our AI Voice Agent Handles on Every Call
+          </h2>
+          <p className="mt-4 text-[17px] leading-[1.45] text-cream/90 md:mt-[calc(20*var(--fx))] md:text-[calc(22*var(--fx))]">
+            One AI host answers every line at once, during the dinner rush and
+            after close, and hands the call to your team when a guest asks for
+            a person.
+          </p>
+        </div>
         <StoryScroller steps={steps} />
       </div>
     </section>

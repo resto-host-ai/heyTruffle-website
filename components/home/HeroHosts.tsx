@@ -262,6 +262,10 @@ export default function HeroHosts() {
   return (
     <div className="relative z-10 mx-auto mb-10 mt-14 w-[calc(100%-32px)] rounded-card border border-white/10 bg-[#231e20] p-[18px] font-body text-cream md:mb-0 md:mt-[calc(80*var(--fx))] md:w-[90%] md:rounded-b-none md:border-0 md:bg-ink md:px-[calc(40*var(--fx))] md:pb-[calc(56*var(--fx))] md:pt-[calc(60*var(--fx))]">
       <div className="mx-auto md:max-w-[calc(1330*var(--fx))]">
+        {/* Subtitle over the sample calls (copy, not a heading) */}
+        <p className="mb-4 text-center text-[14px] uppercase tracking-[0.14em] text-cream/70 md:mb-[calc(32*var(--fx))] md:text-[calc(15*var(--fx))]">
+          Hear a real call
+        </p>
         {/* Host pills — a swipeable row on mobile, a centered row on desktop */}
         <div className="-mx-[18px] flex snap-x scroll-px-[18px] gap-2.5 overflow-x-auto px-[18px] [-ms-overflow-style:none] [scrollbar-width:none] md:mx-0 md:flex-wrap md:justify-center md:gap-[calc(45*var(--fx))] md:overflow-visible md:px-0 [&::-webkit-scrollbar]:hidden">
           {HOSTS.map((h) => {
